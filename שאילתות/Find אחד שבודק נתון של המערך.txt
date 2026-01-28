@@ -1,0 +1,2 @@
+-- חיפוש תחרויות שבהן משתתפת שרה לוי
+db.competitions.find({participants: "Sarah Levy"})

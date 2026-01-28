@@ -1,0 +1,73 @@
+db.song.insertMany([
+
+{
+    "_id": "001",
+    "name": "Ten BeLibenu",
+    "genre": "Soft Nigun",
+    "creativeYear": 1998,
+    "songLength": 210
+  },
+  {
+    "_id": "002",
+    "name": "Abba SheBaShamayim",
+    "genre": "Modern Prayer",
+    "creativeYear": 2005,
+    "songLength": 240
+  },
+  {
+    "_id": "003",
+    "name": "SheYibane Beit HaMikdash",
+    "genre": "Longing for the Temple",
+    "creativeYear": 2010,
+    "songLength": 195
+  },
+  {
+    "_id": "004",
+    "name": "MiMa'amakim",
+    "genre": "Deep Soul",
+    "creativeYear": 2000,
+    "songLength": 230
+  },
+  {
+    "_id": "005",
+    "name": "Rachem Na",
+    "genre": "Selichot (Forgiveness)",
+    "creativeYear": 1995,
+    "songLength": 220
+  },
+  {
+    "_id": "006",
+    "name": "Shalom Aleichem",
+    "genre": "Shabbat Welcoming",
+    "creativeYear": 1980,
+    "songLength": 180
+  },
+  {
+    "_id": "007",
+    "name": "VeHa'er Eineinu",
+    "genre": "Hasidic Nigun",
+    "creativeYear": 2012,
+    "songLength": 200
+  },
+  {
+    "_id": "008",
+    "name": "Ana Avda",
+    "genre": "Devotional Song",
+    "creativeYear": 2008,
+    "songLength": 250
+  },
+  {
+    "_id": "009",
+    "name": "Lecha Dodi",
+    "genre": "Shabbat Welcoming",
+    "creativeYear": 1975,
+    "songLength": 190
+  },
+  {
+    "_id": "010",
+    "name": "Im Eshkachech",
+    "genre": "Jerusalem Song",
+    "creativeYear": 2003,
+    "songLength": 210
+  }
+    ])

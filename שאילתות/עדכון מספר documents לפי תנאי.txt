@@ -1,0 +1,8 @@
+--יצירת אינדקס לערים ודירוגים
+db.participant.createIndex({"city":1,"rating":1})
+
+--עדכון ציון לכל משתתפי חיפה שציונם מתחת ל-4.6
+db.participant.updateMany({
+        "city": "Haifa",
+        "rating":{$lt: 4.6}},{
+        $set: {"rating": 4.75}})

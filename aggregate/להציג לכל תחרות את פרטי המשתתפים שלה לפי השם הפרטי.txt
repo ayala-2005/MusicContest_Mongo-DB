@@ -1,0 +1,7 @@
+--להציג לכל תחרות את פרטי המשתתפים שלה לפי השם הפרטי
+db.competitions.aggregate([{
+ $lookup:{
+   from: "participant",
+   localField: "participants",
+   foreignField: "firstName",
+   as: "participantDetails"}}])

@@ -1,0 +1,4 @@
+--ספירת כל התחרויות שקורות בעיר מסוימת
+db.competitions.aggregate([
+{$match:{location:"Jerusalem"}},
+{$count:"numberOfCompetitions"}])

@@ -1,0 +1,8 @@
+--סיכום משתתפים לפי עיר עם ממוצע דירוג מהגבוה לנמוך ל5 ערים
+db.participant.aggregate([
+{$group:{
+_id: "$city",
+countParticipants:{ $sum: 1 },
+avgRating:{$avg:"$rating"}}},
+{$sort:{avgRating: -1 }},
+{$limit: 5}])

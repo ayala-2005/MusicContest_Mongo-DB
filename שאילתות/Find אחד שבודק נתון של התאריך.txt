@@ -1,0 +1,7 @@
+-- יצירת אינדקס על שדה התאריך
+db.competitions.createIndex({"date": 1})
+
+-- שאילתה לתחרות הקרובה ביותר - מהיום ואילך
+db.competitions.find({date: {$gte: new Date()}})
+.sort({date: 1})
+.limit(1)

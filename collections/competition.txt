@@ -1,0 +1,63 @@
+db.competitions.insertMany([
+
+{
+    "competitionId": "comp001",
+    "competitionName": "Shira Festival",
+    "date": "2025-06-20",
+    "location": "Jerusalem",
+    "description": "Annual singing competition for religious songs.",
+    "participants": [
+      "Moshe Cohen",
+      "Sarah Levy",
+      "Yosef Rosenberg"
+    ]
+  },
+  {
+    "competitionId": "comp002",
+    "competitionName": "Nigun Challenge",
+    "date": "2025-07-10",
+    "location": "Bnei Brak",
+    "description": "A competition focused on traditional nigunim.",
+    "participants": [
+      "Menachem Goldstein",
+      "Chaya Cohen",
+      "David Mizrahi"
+    ]
+  },
+  {
+    "competitionId": "comp003",
+    "competitionName": "Kumzits Night",
+    "date": "2025-08-15",
+    "location": "Safed",
+    "description": "An evening of song and spiritual gathering.",
+    "participants": [
+      "Shimon Katz",
+      "Miriam Katz",
+      "Rivka Rosenberg"
+    ]
+  },
+  {
+    "competitionId": "comp004",
+    "competitionName": "Prayer Song Contest",
+    "date": "2025-09-05",
+    "location": "Haifa",
+    "description": "Competition for the best prayer songs.",
+    "participants": [
+      "Yitzhak Friedman",
+      "Chana Friedman",
+      "Shmuel Kaplan"
+    ]
+  },
+  {
+    "competitionId": "comp005",
+    "competitionName": "Melody of Faith",
+    "date": "2025-10-12",
+    "location": "Modi’in",
+    "description": "Showcasing faith-inspired melodies and compositions.",
+    "participants": [
+      "Baruch Shapiro",
+      "Eliyahu Weiss",
+      "Sarah Levy"
+    ]
+  }
+  ])

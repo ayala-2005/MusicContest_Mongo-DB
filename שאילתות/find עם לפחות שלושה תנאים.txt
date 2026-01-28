@@ -1,0 +1,9 @@
+--יצירת אינדקס לערים וגילאים
+db.participant.createIndex({ city: 1, age: 1 })
+
+--צפייה ברשימת משתתפים מעל גיל 16, מירושלים, עם ציון מעל 4
+
+db.participant.find({
+  city: "Jerusalem",
+  age: {$gt: 16},
+  rating: {$gt: 4}})

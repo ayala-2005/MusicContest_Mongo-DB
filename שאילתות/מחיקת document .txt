@@ -1,0 +1,2 @@
+--מחיקת שופט
+db.judge.deleteOne({"_id": "001"})

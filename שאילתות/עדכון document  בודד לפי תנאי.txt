@@ -1,0 +1,4 @@
+--עדכון פרטי שופט
+db.judge.updateOne(
+{"_id": "001"},
+{$set: {"phoneNumber": "050-9999999"}})

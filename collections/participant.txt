@@ -1,0 +1,138 @@
+ db.participant.insertMany([
+
+ {
+    "firstName": "Moshe",
+    "lastName": "Cohen",
+    "age": 34,
+    "city": "Jerusalem",
+    "phone": "052-1234567",
+    "email": "moshe.cohen@mail.com",
+    "rating": 4.5
+  },
+  {
+    "firstName": "Avraham",
+    "lastName": "Levy",
+    "age": 42,
+    "city": "Bnei Brak",
+    "phone": "054-2345678",
+    "email": "avraham.levy@mail.com",
+    "rating": 4.7
+  },
+  {
+    "firstName": "Yitzhak",
+    "lastName": "Friedman",
+    "age": 29,
+    "city": "Ashdod",
+    "phone": "050-3456789",
+    "email": "yitzhak.friedman@mail.com",
+    "rating": 4.2
+  },
+  {
+    "firstName": "Shimon",
+    "lastName": "Katz",
+    "age": 37,
+    "city": "Beit Shemesh",
+    "phone": "053-4567890",
+    "email": "shimon.katz@mail.com",
+    "rating": 4.6
+  },
+  {
+    "firstName": "Yosef",
+    "lastName": "Rosenberg",
+    "age": 31,
+    "city": "Safed",
+    "phone": "052-5678901",
+    "email": "yosef.rosenberg@mail.com",
+    "rating": 4.3
+  },
+  {
+    "firstName": "Menachem",
+    "lastName": "Goldstein",
+    "age": 45,
+    "city": "Modi’in",
+    "phone": "054-6789012",
+    "email": "menachem.goldstein@mail.com",
+    "rating": 4.8
+  },
+  {
+    "firstName": "Baruch",
+    "lastName": "Shapiro",
+    "age": 28,
+    "city": "Ashkelon",
+    "phone": "050-7890123",
+    "email": "baruch.shapiro@mail.com",
+    "rating": 4.4
+  },
+  {
+    "firstName": "Eliyahu",
+    "lastName": "Weiss",
+    "age": 39,
+    "city": "Rehovot",
+    "phone": "053-8901234",
+    "email": "eliyahu.weiss@mail.com",
+    "rating": 4.5
+  },
+  {
+    "firstName": "David",
+    "lastName": "Mizrahi",
+    "age": 33,
+    "city": "Haifa",
+    "phone": "052-9012345",
+    "email": "david.mizrahi@mail.com",
+    "rating": 4.6
+  },
+  {
+    "firstName": "Shmuel",
+    "lastName": "Kaplan",
+    "age": 40,
+    "city": "Netanya",
+    "phone": "054-0123456",
+    "email": "shmuel.kaplan@mail.com",
+    "rating": 4.7
+  },
+  {
+    "firstName": "Chaya",
+    "lastName": "Cohen",
+    "age": 27,
+    "city": "Jerusalem",
+    "phone": "052-1122334",
+    "email": "chaya.cohen@mail.com",
+    "rating": 4.5
+  },
+  {
+    "firstName": "Sarah",
+    "lastName": "Levy",
+    "age": 36,
+    "city": "Bnei Brak",
+    "phone": "054-2233445",
+    "email": "sarah.levy@mail.com",
+    "rating": 4.6
+  },
+  {
+    "firstName": "Chana",
+    "lastName": "Friedman",
+    "age": 30,
+    "city": "Ashdod",
+    "phone": "050-3344556",
+    "email": "chana.friedman@mail.com",
+    "rating": 4.4
+  },
+  {
+    "firstName": "Miriam",
+    "lastName": "Katz",
+    "age": 34,
+    "city": "Beit Shemesh",
+    "phone": "053-4455667",
+    "email": "miriam.katz@mail.com",
+    "rating": 4.7
+  },
+  {
+    "firstName": "Rivka",
+    "lastName": "Rosenberg",
+    "age": 32,
+    "city": "Safed",
+    "phone": "052-5566778",
+    "email": "rivka.rosenberg@mail.com",
+    "rating": 4.5
+  }
+    ])

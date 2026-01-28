@@ -1,0 +1,9 @@
+--להציג את השמות והדירוג של המשתתפים וממיינת אותם מהדירוג הגבוה לנמוך
+db.participant.aggregate([
+{
+$project: {
+ firstName: 1,
+ lastName: 1,
+ rating: 1}},
+{
+ $sort: { rating: -1 }}])

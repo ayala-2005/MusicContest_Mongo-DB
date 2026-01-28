@@ -1,0 +1,72 @@
+db.judge.insertMany([
+{
+  "_id": "001",
+  "firstName": "Moshe",
+  "lastName": "Cohen",
+  "phoneNumber": "0583235766",
+  "seniority": "5"
+},
+{
+  "_id": "002",
+  "firstName": "Yitzhak",
+  "lastName": "Levi",
+  "phoneNumber": "0524678392",
+  "seniority": "3"
+},
+{
+  "_id": "003",
+  "firstName": "Yaakov",
+  "lastName": "Mizrahi",
+  "phoneNumber": "0547891234",
+  "seniority": "7"
+},
+{
+  "_id": "004",
+  "firstName": "Ariel",
+  "lastName": "Ben David",
+  "phoneNumber": "0501234567",
+  "seniority": "2"
+},
+{
+  "_id": "005",
+  "firstName": "Shimon",
+  "lastName": "Peretz",
+  "phoneNumber": "0539876543",
+  "seniority": "4"
+},
+{
+  "_id": "006",
+  "firstName": "Eliyahu",
+  "lastName": "Sharabi",
+  "phoneNumber": "0581112233",
+  "seniority": "6"
+},
+{
+  "_id": "007",
+  "firstName": "Daniel",
+  "lastName": "Malka",
+  "phoneNumber": "0556677889",
+  "seniority": "1"
+},
+{
+  "_id": "008",
+  "firstName": "Reuven",
+  "lastName": "Amar",
+  "phoneNumber": "0529988776",
+  "seniority": "8"
+},
+{
+  "_id": "009",
+  "firstName": "Avi",
+  "lastName": "Zrihen",
+  "phoneNumber": "0533322110",
+  "seniority": "3"
+},
+{
+  "_id": "010",
+  "firstName": "David",
+  "lastName": "Toledano",
+  "phoneNumber": "0508765432",
+  "seniority": "5"
+}
+])
